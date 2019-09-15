@@ -1,7 +1,7 @@
 # **Welcome to the CS-451/Commerce Bank Project Wiki**<br/>
 
 ## **1)Introduction.-**<br/>
-For this project, our group is conform of 4 students(Parnian Habibi, Daniel Bae, Anh Nguyen, and Luis Usseglio).
+For this project, our group is conform of 4 students(Parnian Habibi, Daniel Bae, Anh Nguyen, and Luis Usseglio), and this is our first iteration of the project. 
 
 ## **2)Objectives.-**<br/>
 The objectives are show inside excel team estimate efforts link show below , after you need to download the file to be able to open it in Excel.
