@@ -1,16 +1,16 @@
 # **Welcome to the CS-451/Commerce Bank Project Wiki**<br/>
-# **1)Introduction.-**<br/>
+## *1)Introduction.-**<br/>
 For this project, our group was conform of 4 students(Parnian Habibi, Daniel Bae, Anh Nguyen, and Luis Usseglio).
 
-# **2)Objectives.-**<br/>
+## **2)Objectives.-**<br/>
 
-# **3)Approaches/Methods.-**<br/>
+## **3)Approaches/Methods.-**<br/>
 
-# **4)Workflow.-**<br/>
+## **4)Workflow.-**<br/>
 
-# **5)Parameters.-**<br/>
+## **5)Parameters.-**<br/>
 
-# **6)Evaluation.-**<br/>
+## **6)Evaluation.-**<br/>
 
-# **7)Conclusion.-**<br/>
+## **7)Conclusion.-**<br/>
 
